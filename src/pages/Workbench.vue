@@ -43,6 +43,7 @@ function submit() {
         </fieldset>
         <div class="actions"><AppButton primary type="submit" :disabled="app.state.role === 'reader'">{{ meta.action }}</AppButton>
           <RouterLink v-if="run" class="app-link" to="/handoff">转到{{ meta.modules[3] }}</RouterLink>
+          <RouterLink class="app-link" to="/retention">留样复核台：甲乙组唯一留样分配与领料 →</RouterLink>
         </div>
         <p v-if="error" class="feedback" role="alert">{{ error }}</p>
       </form>
